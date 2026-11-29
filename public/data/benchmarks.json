@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-28T21:21:19.353Z",
+ "fetchedAt": "2026-11-29T21:21:21.546Z",
  "metas": [
   {
    "source": "artificial-analysis",
@@ -17,7 +17,7 @@
   },
   {
    "source": "design-arena",
-   "asOf": "2026-11-28T12:00:32.510Z",
+   "asOf": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "citation": "Source: Design Arena (www.designarena.ai) via OpenRouter (openrouter.ai/rankings).",
    "sourceUrl": "https://www.designarena.ai"
@@ -9677,7 +9677,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1459,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9686,7 +9686,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 66.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9695,7 +9695,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1445,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9704,7 +9704,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 62.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9713,7 +9713,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1443,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9722,7 +9722,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 61.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9730,8 +9730,8 @@
    "modelPermaslug": "google/gemini-4-carbon-20261110",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1434,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1433,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9739,8 +9739,8 @@
    "modelPermaslug": "google/gemini-4-carbon-20261110",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 63.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 63.7,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9748,8 +9748,8 @@
    "modelPermaslug": "google/gemini-4-neon-20261118",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1431,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1430,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9758,7 +9758,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 63,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9767,7 +9767,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1417,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9775,8 +9775,8 @@
    "modelPermaslug": "anthropic/claude-sonnet-5.5-20260928",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 58.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 58.2,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9784,8 +9784,8 @@
    "modelPermaslug": "openai/gpt-6.1-sol-20260929",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1412,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1413,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9793,8 +9793,8 @@
    "modelPermaslug": "openai/gpt-6.1-sol-20260929",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 56.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 56.6,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9803,7 +9803,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1406,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9812,7 +9812,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 60.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9821,7 +9821,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1404,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9830,7 +9830,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9839,7 +9839,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1402,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9848,7 +9848,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9857,7 +9857,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1401,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9866,7 +9866,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 59.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9875,7 +9875,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1399,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9884,7 +9884,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 60.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9893,7 +9893,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1387,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9901,8 +9901,8 @@
    "modelPermaslug": "google/gemini-4-hydrogen-20261112",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 55.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 56,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9911,7 +9911,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1382,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9920,7 +9920,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9928,8 +9928,8 @@
    "modelPermaslug": "google/gemini-4-argon-20261013",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1380,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1381,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9938,7 +9938,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9947,7 +9947,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1369,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9956,7 +9956,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9965,7 +9965,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1367,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9974,7 +9974,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9983,7 +9983,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1358,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -9992,7 +9992,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10001,7 +10001,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1352,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10010,7 +10010,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10019,7 +10019,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1350,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10028,7 +10028,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10036,8 +10036,8 @@
    "modelPermaslug": "meta/muse-spark-open-20261015",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1346,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1345,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10046,7 +10046,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10055,7 +10055,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1344,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10064,7 +10064,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10072,8 +10072,8 @@
    "modelPermaslug": "deepseek/deepseek-v4.1-flash-20261017",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1341,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1342,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10081,8 +10081,8 @@
    "modelPermaslug": "deepseek/deepseek-v4.1-flash-20261017",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 48.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 48.9,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10091,7 +10091,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1339,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10100,7 +10100,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10108,8 +10108,8 @@
    "modelPermaslug": "anthropic/claude-haiku-5.5-20261007",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1335,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1336,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10118,7 +10118,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10127,7 +10127,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1335,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10136,7 +10136,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10145,7 +10145,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1331,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10154,7 +10154,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10163,7 +10163,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1331,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10172,7 +10172,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10181,7 +10181,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1330,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10190,7 +10190,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 61.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10199,7 +10199,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1327,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10208,7 +10208,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 60.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10217,7 +10217,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1327,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10226,7 +10226,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10235,7 +10235,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1319,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10244,7 +10244,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10253,7 +10253,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1319,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10262,7 +10262,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10271,7 +10271,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1318,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10280,7 +10280,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10289,7 +10289,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1318,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10297,8 +10297,8 @@
    "modelPermaslug": "x-ai/grok-4.7-20260916",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 47.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 47.4,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10307,7 +10307,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1317,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10316,7 +10316,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 59.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10325,7 +10325,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1316,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10334,7 +10334,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10343,7 +10343,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1316,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10352,7 +10352,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10361,7 +10361,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1314,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10370,7 +10370,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 55,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10379,7 +10379,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1314,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10388,7 +10388,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10397,7 +10397,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1312,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10406,7 +10406,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10415,7 +10415,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1310,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10424,7 +10424,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10433,7 +10433,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1308,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10441,8 +10441,8 @@
    "modelPermaslug": "google/gemini-3.5-flash-20260519",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 53.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 53.8,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10451,7 +10451,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1308,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10460,7 +10460,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10469,7 +10469,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1308,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10478,7 +10478,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10487,7 +10487,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1304,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10496,7 +10496,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10505,7 +10505,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1303,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10514,7 +10514,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10523,7 +10523,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1302,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10532,7 +10532,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10541,7 +10541,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1296,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10550,7 +10550,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10559,7 +10559,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1294,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10568,7 +10568,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10577,7 +10577,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1287,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10586,7 +10586,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 55.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10595,7 +10595,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1287,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10604,7 +10604,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10613,7 +10613,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1285,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10622,7 +10622,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 64.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10631,7 +10631,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1283,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10640,7 +10640,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 59.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10649,7 +10649,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1282,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10658,25 +10658,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
-   "version": "v1",
-   "config": null
-  },
-  {
-   "modelPermaslug": "tencent/hy4-flash-20261116",
-   "source": "design-arena",
-   "metric": "design_arena_codecategories_elo",
-   "score": 1279,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
-   "version": "v1",
-   "config": null
-  },
-  {
-   "modelPermaslug": "tencent/hy4-flash-20261116",
-   "source": "design-arena",
-   "metric": "design_arena_codecategories_win_rate",
-   "score": 43.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10685,7 +10667,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1278,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10694,7 +10676,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10703,7 +10685,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1278,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10712,7 +10694,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10721,7 +10703,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1277,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10730,7 +10712,25 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
+   "version": "v1",
+   "config": null
+  },
+  {
+   "modelPermaslug": "tencent/hy4-flash-20261116",
+   "source": "design-arena",
+   "metric": "design_arena_codecategories_elo",
+   "score": 1276,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
+   "version": "v1",
+   "config": null
+  },
+  {
+   "modelPermaslug": "tencent/hy4-flash-20261116",
+   "source": "design-arena",
+   "metric": "design_arena_codecategories_win_rate",
+   "score": 43.5,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10739,7 +10739,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1276,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10748,7 +10748,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 44.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10757,7 +10757,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1274,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10765,8 +10765,8 @@
    "modelPermaslug": "minimax/minimax-m2.7-20260318",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 50.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 50.5,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10775,7 +10775,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1272,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10784,7 +10784,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 43.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10793,7 +10793,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1272,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10802,7 +10802,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10811,7 +10811,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1270,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10820,7 +10820,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 46.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10829,7 +10829,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1269,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10838,7 +10838,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10847,7 +10847,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1262,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10856,7 +10856,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10865,7 +10865,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1258,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10874,7 +10874,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10883,7 +10883,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1253,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10892,7 +10892,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10900,8 +10900,8 @@
    "modelPermaslug": "openai/gpt-5.4-20260305",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 1250,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 1251,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10910,7 +10910,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10919,7 +10919,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1248,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10928,7 +10928,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 56.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10937,7 +10937,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1246,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10946,7 +10946,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10955,7 +10955,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1246,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10964,7 +10964,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10973,7 +10973,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1244,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10982,7 +10982,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 41.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -10991,7 +10991,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1231,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11000,7 +11000,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 55.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11009,7 +11009,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1230,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11018,7 +11018,25 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
+   "version": "v1",
+   "config": null
+  },
+  {
+   "modelPermaslug": "upstage/solar-mini-4-5-20261125",
+   "source": "design-arena",
+   "metric": "design_arena_codecategories_elo",
+   "score": 1227,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
+   "version": "v1",
+   "config": null
+  },
+  {
+   "modelPermaslug": "upstage/solar-mini-4-5-20261125",
+   "source": "design-arena",
+   "metric": "design_arena_codecategories_win_rate",
+   "score": 36.8,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11027,7 +11045,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1226,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11036,7 +11054,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11045,7 +11063,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1226,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11053,26 +11071,8 @@
    "modelPermaslug": "x-ai/grok-4.3-20260430",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 43.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
-   "version": "v1",
-   "config": null
-  },
-  {
-   "modelPermaslug": "upstage/solar-mini-4-5-20261125",
-   "source": "design-arena",
-   "metric": "design_arena_codecategories_elo",
-   "score": 1226,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
-   "version": "v1",
-   "config": null
-  },
-  {
-   "modelPermaslug": "upstage/solar-mini-4-5-20261125",
-   "source": "design-arena",
-   "metric": "design_arena_codecategories_win_rate",
-   "score": 36.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 43.2,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11081,7 +11081,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1224,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11090,7 +11090,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11099,7 +11099,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1223,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11108,7 +11108,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11117,7 +11117,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1222,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11126,7 +11126,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 38.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11135,7 +11135,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1221,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11144,7 +11144,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11153,7 +11153,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1221,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11162,7 +11162,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11171,7 +11171,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1220,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11180,7 +11180,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 41.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11189,7 +11189,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1219,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11198,7 +11198,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11207,7 +11207,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1218,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11216,7 +11216,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11225,7 +11225,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1216,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11234,7 +11234,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 56,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11243,7 +11243,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1216,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11252,7 +11252,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 40.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11261,7 +11261,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1212,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11270,7 +11270,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 55.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11279,7 +11279,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1212,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11288,7 +11288,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11297,7 +11297,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1212,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11306,7 +11306,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11315,7 +11315,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1211,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11324,7 +11324,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11333,7 +11333,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1210,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11342,7 +11342,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11351,7 +11351,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1209,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11360,7 +11360,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11369,7 +11369,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1208,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11378,7 +11378,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11387,7 +11387,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1207,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11396,7 +11396,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11405,7 +11405,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1207,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11414,7 +11414,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11423,7 +11423,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1206,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11432,7 +11432,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11441,7 +11441,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1206,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11450,7 +11450,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11459,7 +11459,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1206,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11468,7 +11468,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11477,7 +11477,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1205,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11486,7 +11486,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11495,7 +11495,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1205,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11504,7 +11504,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 49.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11513,7 +11513,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1202,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11522,7 +11522,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 55.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11531,7 +11531,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1202,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11540,7 +11540,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11549,7 +11549,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1202,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11557,8 +11557,8 @@
    "modelPermaslug": "meta/muse-glimmer-30b-20260810",
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
-   "score": 34,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 34.1,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11567,7 +11567,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1197,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11576,7 +11576,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11585,7 +11585,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1193,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11594,7 +11594,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 57.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11603,7 +11603,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1193,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11612,7 +11612,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 54.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11621,7 +11621,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1192,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11630,7 +11630,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11639,7 +11639,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1191,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11648,7 +11648,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11657,7 +11657,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1189,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11666,7 +11666,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 31.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11675,7 +11675,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1186,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11684,7 +11684,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11693,7 +11693,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1184,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11702,7 +11702,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 35.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11711,7 +11711,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1184,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11720,7 +11720,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 61.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11729,7 +11729,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1183,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11738,7 +11738,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11747,7 +11747,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1182,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11756,7 +11756,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 53.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11765,7 +11765,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1179,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11774,7 +11774,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 52.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11783,7 +11783,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1178,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11792,7 +11792,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11801,7 +11801,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1177,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11810,7 +11810,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11819,7 +11819,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1176,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11828,7 +11828,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11837,7 +11837,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1170,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11846,7 +11846,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 29.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11855,7 +11855,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1161,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11864,7 +11864,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 45.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11873,7 +11873,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1158,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11882,7 +11882,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 40.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11891,7 +11891,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1156,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11900,7 +11900,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 44.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11909,7 +11909,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1156,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11918,7 +11918,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 43.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11927,7 +11927,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1156,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11936,7 +11936,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 42.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11945,7 +11945,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1153,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11954,7 +11954,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11963,7 +11963,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1151,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11972,7 +11972,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 44,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11981,7 +11981,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1150,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11990,7 +11990,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 43,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -11999,7 +11999,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1149,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12008,7 +12008,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12017,7 +12017,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1145,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12026,7 +12026,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 46.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12035,7 +12035,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1142,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12044,7 +12044,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 42.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12053,7 +12053,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1139,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12062,7 +12062,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12071,7 +12071,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1137,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12080,7 +12080,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 41.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12089,7 +12089,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1135,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12098,7 +12098,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 41.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12107,7 +12107,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1125,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12116,7 +12116,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12125,7 +12125,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1122,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12134,7 +12134,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12143,7 +12143,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1113,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12152,7 +12152,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 36.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12161,7 +12161,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1110,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12170,7 +12170,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 48.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12179,7 +12179,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1106,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12188,7 +12188,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 44,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12197,7 +12197,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1102,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12206,7 +12206,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 40.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12215,7 +12215,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1100,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12224,7 +12224,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 45.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12233,7 +12233,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1100,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12242,7 +12242,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 36.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12251,7 +12251,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1094,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12260,7 +12260,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 42.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12269,7 +12269,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1079,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12278,7 +12278,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 42.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12287,7 +12287,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1074,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12296,7 +12296,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12305,7 +12305,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1074,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12314,7 +12314,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 40.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12323,7 +12323,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1066,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12332,7 +12332,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 50.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12341,7 +12341,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1065,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12350,7 +12350,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 35.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12359,7 +12359,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1062,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12368,7 +12368,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 41.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12377,7 +12377,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1061,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12386,7 +12386,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 51.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12395,7 +12395,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1051,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12404,7 +12404,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 37.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12413,7 +12413,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1048,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12422,7 +12422,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 38.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12431,7 +12431,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1048,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12440,7 +12440,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 36.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12449,7 +12449,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1048,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12458,7 +12458,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 19.9,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12467,7 +12467,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1043,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12476,7 +12476,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 38.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12485,7 +12485,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1034,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12494,7 +12494,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12503,7 +12503,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1024,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12512,7 +12512,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 27.1,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12521,7 +12521,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1017,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12530,7 +12530,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 46.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12539,7 +12539,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1004,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12548,7 +12548,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 47.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12557,7 +12557,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 1004,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12566,7 +12566,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 33.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12575,7 +12575,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 983,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12584,7 +12584,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 37.5,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12593,7 +12593,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 980,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12602,7 +12602,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 32.4,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12611,7 +12611,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 978,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12620,7 +12620,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 27.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12629,7 +12629,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 948,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12638,7 +12638,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 39.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12647,7 +12647,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 921,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12656,7 +12656,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 35.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12665,7 +12665,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 912,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12674,7 +12674,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 33.3,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12682,8 +12682,8 @@
    "modelPermaslug": "openai/gpt-4o",
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
-   "score": 901,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "score": 902,
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12692,7 +12692,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 34.8,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12701,7 +12701,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 875,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12710,7 +12710,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 30.2,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12719,7 +12719,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 856,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12728,7 +12728,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 27.7,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12737,7 +12737,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_elo",
    "score": 831,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   },
@@ -12746,7 +12746,7 @@
    "source": "design-arena",
    "metric": "design_arena_codecategories_win_rate",
    "score": 26.6,
-   "evaluatedAt": "2026-11-28T12:00:32.510Z",
+   "evaluatedAt": "2026-11-29T12:00:30.619Z",
    "version": "v1",
    "config": null
   }
